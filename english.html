@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Английский язык | FARABIUS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-row">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4"/><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4" transform="rotate(45 12 12)"/></svg>
+      FARABIUS
+    </a>
+    <nav>
+      <a href="index.html" data-i18n="nav-home">Главная</a>
+      <a href="math.html" data-i18n="nav-math">Высшая математика</a>
+      <a href="english.html" class="active" data-i18n="nav-english">Английский язык</a>
+      <a href="cpp.html" data-i18n="nav-cpp">Профильный C++</a>
+      <a href="index.html#assessment" data-i18n="nav-tests">Тесты</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Язык">
+        <button data-lang="ru" class="active">RU</button>
+        <button data-lang="kk">KK</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="menu-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="subject-hero wrap">
+  <div class="icon-big">Aa</div>
+  <div class="subject-hero-copy">
+    <div class="eyebrow"><span data-i18n="eyebrow">Материалы</span></div>
+    <h1 data-i18n="title">Английский язык</h1>
+    <p class="lead" data-i18n="subtitle">Грамматика, академическое чтение, письмо и лексика уровня B2+ — всё, что проверяют на вступительном тесте по английскому.</p>
+    <div class="subject-stats">
+      <div><strong>5</strong><span data-i18n="stat-modules">модулей</span></div>
+      <div><strong>28</strong><span data-i18n="stat-lessons">уроков</span></div>
+      <div><strong>3</strong><span data-i18n="stat-tests">теста</span></div>
+    </div>
+  </div>
+  <div class="overall-progress">
+    <div class="progress-label" data-i18n="progress-overall">Общий прогресс — 65%</div>
+    <div class="progress-track" style="margin-top:8px;"><div class="progress-fill" style="width:65%"></div></div>
+    <a href="#tests" class="btn btn-primary" style="margin-top:18px; width:100%; justify-content:center;" data-i18n="cta-test">Пройти тест →</a>
+  </div>
+</section>
+
+<section class="block" id="program">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="program-eyebrow">Программа</span></div>
+      <h2 data-i18n="program-title">Пять модулей курса</h2>
+    </div>
+
+    <details class="module" open>
+      <summary>
+        <span data-i18n="m1-title">1. Grammar &amp; Structures</span>
+        <span class="module-meta"><span data-i18n="m1-meta">6 уроков · изучено</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l1">Повторение времён глагола</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l2">Условные предложения</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l3">Страдательный залог</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l4">Сложные конструкции предложений</span></li>
+      </ul>
+    </details>
+
+    <details class="module" open>
+      <summary>
+        <span data-i18n="m2-title">2. Academic Reading</span>
+        <span class="module-meta"><span data-i18n="m2-meta">5 уроков · в процессе</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot done"></span><span data-i18n="m2-l1">Skimming и scanning текста</span></li>
+        <li><span class="lesson-dot progress"></span><span data-i18n="m2-l2">Работа с академическими текстами</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m2-l3">Вопросы True / False / Not Given</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m3-title">3. Academic Writing</span>
+        <span class="module-meta"><span data-i18n="m3-meta">5 уроков · в процессе</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot progress"></span><span data-i18n="m3-l1">Структура эссе</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m3-l2">Аргументированное эссе</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m3-l3">Типичные ошибки на письме</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m4-title">4. Vocabulary Builder</span>
+        <span class="module-meta"><span data-i18n="m4-meta">8 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l1">Academic Word List</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l2">Синонимы и коллокации</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l3">Словообразование</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m5-title">5. Listening Practice</span>
+        <span class="module-meta"><span data-i18n="m5-meta">4 урока · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l1">Лекционный формат прослушивания</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l2">Стратегии конспектирования</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l3">Пробный тест на аудирование</span></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section class="block" id="materials-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="materials-eyebrow">Материалы</span></div>
+      <h2 data-i18n="materials-title">Списки слов и примеры работ</h2>
+    </div>
+    <div class="materials-list">
+      <div class="material-item">
+        <div class="material-icon">PDF</div>
+        <div><h4 data-i18n="mat1-title">Словарь академической лексики</h4><p data-i18n="mat1-desc">300 слов с примерами употребления</p></div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon">PDF</div>
+        <div><h4 data-i18n="mat2-title">Примеры эссе с разбором</h4><p data-i18n="mat2-desc">10 работ уровня B2–C1 с комментариями</p></div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon" data-i18n="tag-audio">АУДИО</div>
+        <div><h4 data-i18n="mat3-title">Подборка аудирования</h4><p data-i18n="mat3-desc">12 треков в формате вступительного теста</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tests">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="tests-eyebrow">Тесты</span></div>
+      <h2 data-i18n="tests-title">Проверь себя по каждому модулю</h2>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th data-i18n="th-test">Тест</th>
+          <th data-i18n="th-questions">Вопросов</th>
+          <th data-i18n="th-status">Статус</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-i18n="test1-name">Grammar test</td>
+          <td>10</td>
+          <td><span class="status done"><span class="dot done"></span><span data-i18n="status-done">Пройден 9/10</span></span></td>
+        </tr>
+        <tr>
+          <td data-i18n="test2-name">Reading test</td>
+          <td>10</td>
+          <td><span class="status done"><span class="dot done"></span><span data-i18n="status-done2">Пройден 7/10</span></span></td>
+        </tr>
+        <tr>
+          <td data-i18n="test3-name">Writing test</td>
+          <td>1 эссе</td>
+          <td><span class="status new"><span class="dot new"></span><span data-i18n="status-new">Не начат</span></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <div class="logo">FARABIUS</div>
+    <p data-i18n="footer-note">FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const translations = {
+  ru: {
+    "nav-home":"Главная","nav-math":"Высшая математика","nav-english":"Английский язык","nav-cpp":"Профильный C++","nav-tests":"Тесты",
+    "eyebrow":"Материалы","title":"Английский язык",
+    "subtitle":"Грамматика, академическое чтение, письмо и лексика уровня B2+ — всё, что проверяют на вступительном тесте по английскому.",
+    "stat-modules":"модулей","stat-lessons":"уроков","stat-tests":"теста",
+    "progress-overall":"Общий прогресс — 65%","cta-test":"Пройти тест →",
+    "program-eyebrow":"Программа","program-title":"Пять модулей курса",
+    "m1-title":"1. Grammar & Structures","m1-meta":"6 уроков · изучено",
+    "m1-l1":"Повторение времён глагола","m1-l2":"Условные предложения","m1-l3":"Страдательный залог","m1-l4":"Сложные конструкции предложений",
+    "m2-title":"2. Academic Reading","m2-meta":"5 уроков · в процессе",
+    "m2-l1":"Skimming и scanning текста","m2-l2":"Работа с академическими текстами","m2-l3":"Вопросы True / False / Not Given",
+    "m3-title":"3. Academic Writing","m3-meta":"5 уроков · в процессе",
+    "m3-l1":"Структура эссе","m3-l2":"Аргументированное эссе","m3-l3":"Типичные ошибки на письме",
+    "m4-title":"4. Vocabulary Builder","m4-meta":"8 уроков · не начато",
+    "m4-l1":"Academic Word List","m4-l2":"Синонимы и коллокации","m4-l3":"Словообразование",
+    "m5-title":"5. Listening Practice","m5-meta":"4 урока · не начато",
+    "m5-l1":"Лекционный формат прослушивания","m5-l2":"Стратегии конспектирования","m5-l3":"Пробный тест на аудирование",
+    "materials-eyebrow":"Материалы","materials-title":"Списки слов и примеры работ",
+    "mat1-title":"Словарь академической лексики","mat1-desc":"300 слов с примерами употребления",
+    "mat2-title":"Примеры эссе с разбором","mat2-desc":"10 работ уровня B2–C1 с комментариями",
+    "tag-audio":"АУДИО","mat3-title":"Подборка аудирования","mat3-desc":"12 треков в формате вступительного теста",
+    "tests-eyebrow":"Тесты","tests-title":"Проверь себя по каждому модулю",
+    "th-test":"Тест","th-questions":"Вопросов","th-status":"Статус",
+    "test1-name":"Grammar test","test2-name":"Reading test","test3-name":"Writing test",
+    "status-done":"Пройден 9/10","status-done2":"Пройден 7/10","status-new":"Не начат",
+    "footer-note":"FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля."
+  },
+  kk: {
+    "nav-home":"Басты бет","nav-math":"Жоғары математика","nav-english":"Ағылшын тілі","nav-cpp":"Бейінді C++","nav-tests":"Тесттер",
+    "eyebrow":"Материалдар","title":"Ағылшын тілі",
+    "subtitle":"Грамматика, академиялық оқу, жазу және B2+ деңгейіндегі лексика — ағылшын тілінен кіру тестінде тексерілетіннің бәрі.",
+    "stat-modules":"модуль","stat-lessons":"сабақ","stat-tests":"тест",
+    "progress-overall":"Жалпы прогресс — 65%","cta-test":"Тестті тапсыру →",
+    "program-eyebrow":"Бағдарлама","program-title":"Курстың бес модулі",
+    "m1-title":"1. Grammar & Structures","m1-meta":"6 сабақ · оқылды",
+    "m1-l1":"Етістік шақтарын қайталау","m1-l2":"Шартты сөйлемдер","m1-l3":"Ырықсыз етіс","m1-l4":"Күрделі сөйлем құрылымдары",
+    "m2-title":"2. Academic Reading","m2-meta":"5 сабақ · орындалуда",
+    "m2-l1":"Мәтінді skimming және scanning","m2-l2":"Академиялық мәтіндермен жұмыс","m2-l3":"True / False / Not Given сұрақтары",
+    "m3-title":"3. Academic Writing","m3-meta":"5 сабақ · орындалуда",
+    "m3-l1":"Эссе құрылымы","m3-l2":"Дәлелді эссе","m3-l3":"Жазуда жиі кездесетін қателер",
+    "m4-title":"4. Vocabulary Builder","m4-meta":"8 сабақ · басталмады",
+    "m4-l1":"Academic Word List","m4-l2":"Синонимдер мен коллокациялар","m4-l3":"Сөзжасам",
+    "m5-title":"5. Listening Practice","m5-meta":"4 сабақ · басталмады",
+    "m5-l1":"Дәрістік форматта тыңдау","m5-l2":"Конспект жазу стратегиялары","m5-l3":"Тыңдалым бойынша сынақ тест",
+    "materials-eyebrow":"Материалдар","materials-title":"Сөздіктер мен жұмыс үлгілері",
+    "mat1-title":"Академиялық лексика сөздігі","mat1-desc":"Қолдану мысалдары бар 300 сөз",
+    "mat2-title":"Түсіндірмесі бар эссе үлгілері","mat2-desc":"B2–C1 деңгейіндегі 10 жұмыс",
+    "tag-audio":"АУДИО","mat3-title":"Тыңдалым жинағы","mat3-desc":"Кіру тесті форматындағы 12 трек",
+    "tests-eyebrow":"Тесттер","tests-title":"Әр модуль бойынша өзіңді тексер",
+    "th-test":"Тест","th-questions":"Сұрақ саны","th-status":"Мәртебе",
+    "test1-name":"Grammar test","test2-name":"Reading test","test3-name":"Writing test",
+    "status-done":"9/10 тапсырылды","status-done2":"7/10 тапсырылды","status-new":"Басталмады",
+    "footer-note":"FARABIUS есімі Аристотельден кейінгі «екінші ұстаз» атанған ғұлама әл-Фарабидің құрметіне қойылған."
+  },
+  en: {
+    "nav-home":"Home","nav-math":"Higher Mathematics","nav-english":"English Language","nav-cpp":"Specialized C++","nav-tests":"Tests",
+    "eyebrow":"Materials","title":"English Language",
+    "subtitle":"Grammar, academic reading, writing, and B2+ vocabulary — everything tested in the English entrance exam.",
+    "stat-modules":"modules","stat-lessons":"lessons","stat-tests":"tests",
+    "progress-overall":"Overall progress — 65%","cta-test":"Take a test →",
+    "program-eyebrow":"Program","program-title":"Five course modules",
+    "m1-title":"1. Grammar & Structures","m1-meta":"6 lessons · completed",
+    "m1-l1":"Verb tenses review","m1-l2":"Conditionals","m1-l3":"Passive voice","m1-l4":"Complex sentence structures",
+    "m2-title":"2. Academic Reading","m2-meta":"5 lessons · in progress",
+    "m2-l1":"Skimming and scanning","m2-l2":"Working with academic texts","m2-l3":"True / False / Not Given questions",
+    "m3-title":"3. Academic Writing","m3-meta":"5 lessons · in progress",
+    "m3-l1":"Essay structure","m3-l2":"Argumentative essays","m3-l3":"Common writing mistakes",
+    "m4-title":"4. Vocabulary Builder","m4-meta":"8 lessons · not started",
+    "m4-l1":"Academic Word List","m4-l2":"Synonyms and collocations","m4-l3":"Word formation",
+    "m5-title":"5. Listening Practice","m5-meta":"4 lessons · not started",
+    "m5-l1":"Lecture-style listening","m5-l2":"Note-taking strategies","m5-l3":"Full mock listening test",
+    "materials-eyebrow":"Materials","materials-title":"Word lists and sample work",
+    "mat1-title":"Academic vocabulary list","mat1-desc":"300 words with usage examples",
+    "mat2-title":"Annotated essay samples","mat2-desc":"10 B2–C1 level essays with comments",
+    "tag-audio":"AUDIO","mat3-title":"Listening practice pack","mat3-desc":"12 tracks in entrance-test format",
+    "tests-eyebrow":"Tests","tests-title":"Check yourself in every module",
+    "th-test":"Test","th-questions":"Questions","th-status":"Status",
+    "test1-name":"Grammar test","test2-name":"Reading test","test3-name":"Writing test",
+    "status-done":"Passed 9/10","status-done2":"Passed 7/10","status-new":"Not started",
+    "footer-note":"FARABIUS is named after Al-Farabi, the scholar known as the \"Second Teacher\" after Aristotle."
+  }
+};
+initLangSwitch(translations);
+</script>
+
+</body>
+</html>

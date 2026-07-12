@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Профильный C++ | FARABIUS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-row">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4"/><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4" transform="rotate(45 12 12)"/></svg>
+      FARABIUS
+    </a>
+    <nav>
+      <a href="index.html" data-i18n="nav-home">Главная</a>
+      <a href="math.html" data-i18n="nav-math">Высшая математика</a>
+      <a href="english.html" data-i18n="nav-english">Английский язык</a>
+      <a href="cpp.html" class="active" data-i18n="nav-cpp">Профильный C++</a>
+      <a href="index.html#assessment" data-i18n="nav-tests">Тесты</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Язык">
+        <button data-lang="ru" class="active">RU</button>
+        <button data-lang="kk">KK</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="menu-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="subject-hero wrap">
+  <div class="icon-big">&lt;/&gt;</div>
+  <div class="subject-hero-copy">
+    <div class="eyebrow"><span data-i18n="eyebrow">Материалы</span></div>
+    <h1 data-i18n="title">Профильный C++</h1>
+    <p class="lead" data-i18n="subtitle">Синтаксис, структуры данных, алгоритмы и ООП — то, что спрашивают на профильном экзамене и собеседовании при поступлении.</p>
+    <div class="subject-stats">
+      <div><strong>5</strong><span data-i18n="stat-modules">модулей</span></div>
+      <div><strong>32</strong><span data-i18n="stat-lessons">уроков</span></div>
+      <div><strong>2</strong><span data-i18n="stat-tests">теста</span></div>
+    </div>
+  </div>
+  <div class="overall-progress">
+    <div class="progress-label" data-i18n="progress-overall">Общий прогресс — 20%</div>
+    <div class="progress-track" style="margin-top:8px;"><div class="progress-fill" style="width:20%"></div></div>
+    <a href="#tests" class="btn btn-primary" style="margin-top:18px; width:100%; justify-content:center;" data-i18n="cta-test">Пройти тест →</a>
+  </div>
+</section>
+
+<section class="block" id="program">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="program-eyebrow">Программа</span></div>
+      <h2 data-i18n="program-title">Пять модулей курса</h2>
+    </div>
+
+    <details class="module" open>
+      <summary>
+        <span data-i18n="m1-title">1. Основы синтаксиса</span>
+        <span class="module-meta"><span data-i18n="m1-meta">6 уроков · изучено</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l1">Переменные и типы данных</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l2">Условные операторы и циклы</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l3">Функции</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l4">Указатели и ссылки</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m2-title">2. Структуры данных</span>
+        <span class="module-meta"><span data-i18n="m2-meta">7 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m2-l1">Массивы и векторы</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m2-l2">Списки и очереди</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m2-l3">Хэш-таблицы</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m3-title">3. Алгоритмы</span>
+        <span class="module-meta"><span data-i18n="m3-meta">8 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m3-l1">Сортировки</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m3-l2">Поиск</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m3-l3">Рекурсия и динамическое программирование</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m4-title">4. ООП в C++</span>
+        <span class="module-meta"><span data-i18n="m4-meta">6 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l1">Классы и объекты</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l2">Наследование</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l3">Полиморфизм</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m5-title">5. Подготовка к собеседованию</span>
+        <span class="module-meta"><span data-i18n="m5-meta">5 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l1">Разбор типовых задач</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l2">Практика live coding</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l3">Вопросы по теории</span></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section class="block" id="materials-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="materials-eyebrow">Материалы</span></div>
+      <h2 data-i18n="materials-title">Шпаргалки и примеры кода</h2>
+    </div>
+    <div class="materials-list">
+      <div class="material-item">
+        <div class="material-icon">PDF</div>
+        <div><h4 data-i18n="mat1-title">Шпаргалка по STL</h4><p data-i18n="mat1-desc">Контейнеры, итераторы и алгоритмы на одной странице</p></div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon" data-i18n="tag-video">ВИДЕО</div>
+        <div><h4 data-i18n="mat2-title">Разбор задач на алгоритмы</h4><p data-i18n="mat2-desc">8 занятий с пошаговым разбором решений</p></div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon" data-i18n="tag-code">КОД</div>
+        <div><h4 data-i18n="mat3-title">Примеры кода</h4><p data-i18n="mat3-desc">Готовые реализации структур данных и алгоритмов</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tests">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="tests-eyebrow">Тесты</span></div>
+      <h2 data-i18n="tests-title">Проверь себя по каждому модулю</h2>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th data-i18n="th-test">Тест</th>
+          <th data-i18n="th-questions">Вопросов</th>
+          <th data-i18n="th-status">Статус</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-i18n="test1-name">Основы синтаксиса</td>
+          <td>8</td>
+          <td><span class="status progress"><span class="dot progress"></span><span data-i18n="status-progress">Пройден 5/8</span></span></td>
+        </tr>
+        <tr>
+          <td data-i18n="test2-name">Структуры данных</td>
+          <td>10</td>
+          <td><span class="status new"><span class="dot new"></span><span data-i18n="status-new">Не начат</span></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <div class="logo">FARABIUS</div>
+    <p data-i18n="footer-note">FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const translations = {
+  ru: {
+    "nav-home":"Главная","nav-math":"Высшая математика","nav-english":"Английский язык","nav-cpp":"Профильный C++","nav-tests":"Тесты",
+    "eyebrow":"Материалы","title":"Профильный C++",
+    "subtitle":"Синтаксис, структуры данных, алгоритмы и ООП — то, что спрашивают на профильном экзамене и собеседовании при поступлении.",
+    "stat-modules":"модулей","stat-lessons":"уроков","stat-tests":"теста",
+    "progress-overall":"Общий прогресс — 20%","cta-test":"Пройти тест →",
+    "program-eyebrow":"Программа","program-title":"Пять модулей курса",
+    "m1-title":"1. Основы синтаксиса","m1-meta":"6 уроков · изучено",
+    "m1-l1":"Переменные и типы данных","m1-l2":"Условные операторы и циклы","m1-l3":"Функции","m1-l4":"Указатели и ссылки",
+    "m2-title":"2. Структуры данных","m2-meta":"7 уроков · не начато",
+    "m2-l1":"Массивы и векторы","m2-l2":"Списки и очереди","m2-l3":"Хэш-таблицы",
+    "m3-title":"3. Алгоритмы","m3-meta":"8 уроков · не начато",
+    "m3-l1":"Сортировки","m3-l2":"Поиск","m3-l3":"Рекурсия и динамическое программирование",
+    "m4-title":"4. ООП в C++","m4-meta":"6 уроков · не начато",
+    "m4-l1":"Классы и объекты","m4-l2":"Наследование","m4-l3":"Полиморфизм",
+    "m5-title":"5. Подготовка к собеседованию","m5-meta":"5 уроков · не начато",
+    "m5-l1":"Разбор типовых задач","m5-l2":"Практика live coding","m5-l3":"Вопросы по теории",
+    "materials-eyebrow":"Материалы","materials-title":"Шпаргалки и примеры кода",
+    "mat1-title":"Шпаргалка по STL","mat1-desc":"Контейнеры, итераторы и алгоритмы на одной странице",
+    "tag-video":"ВИДЕО","mat2-title":"Разбор задач на алгоритмы","mat2-desc":"8 занятий с пошаговым разбором решений",
+    "tag-code":"КОД","mat3-title":"Примеры кода","mat3-desc":"Готовые реализации структур данных и алгоритмов",
+    "tests-eyebrow":"Тесты","tests-title":"Проверь себя по каждому модулю",
+    "th-test":"Тест","th-questions":"Вопросов","th-status":"Статус",
+    "test1-name":"Основы синтаксиса","test2-name":"Структуры данных",
+    "status-progress":"Пройден 5/8","status-new":"Не начат",
+    "footer-note":"FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля."
+  },
+  kk: {
+    "nav-home":"Басты бет","nav-math":"Жоғары математика","nav-english":"Ағылшын тілі","nav-cpp":"Бейінді C++","nav-tests":"Тесттер",
+    "eyebrow":"Материалдар","title":"Бейінді C++",
+    "subtitle":"Синтаксис, деректер құрылымы, алгоритмдер және ООП — бейіндік емтихан мен сұхбатта сұралатын нәрселер.",
+    "stat-modules":"модуль","stat-lessons":"сабақ","stat-tests":"тест",
+    "progress-overall":"Жалпы прогресс — 20%","cta-test":"Тестті тапсыру →",
+    "program-eyebrow":"Бағдарлама","program-title":"Курстың бес модулі",
+    "m1-title":"1. Синтаксис негіздері","m1-meta":"6 сабақ · оқылды",
+    "m1-l1":"Айнымалылар және деректер түрлері","m1-l2":"Шартты операторлар мен циклдар","m1-l3":"Функциялар","m1-l4":"Көрсеткіштер мен сілтемелер",
+    "m2-title":"2. Деректер құрылымы","m2-meta":"7 сабақ · басталмады",
+    "m2-l1":"Массивтер мен векторлар","m2-l2":"Тізімдер мен кезектер","m2-l3":"Хэш-кестелер",
+    "m3-title":"3. Алгоритмдер","m3-meta":"8 сабақ · басталмады",
+    "m3-l1":"Сұрыптау","m3-l2":"Іздеу","m3-l3":"Рекурсия және динамикалық бағдарламалау",
+    "m4-title":"4. C++ тіліндегі ООП","m4-meta":"6 сабақ · басталмады",
+    "m4-l1":"Кластар мен нысандар","m4-l2":"Мұрагерлену","m4-l3":"Полиморфизм",
+    "m5-title":"5. Сұхбатқа дайындық","m5-meta":"5 сабақ · басталмады",
+    "m5-l1":"Типтік есептерді талдау","m5-l2":"Live coding практикасы","m5-l3":"Теориялық сұрақтар",
+    "materials-eyebrow":"Материалдар","materials-title":"Шпаргалкалар мен код мысалдары",
+    "mat1-title":"STL бойынша шпаргалка","mat1-desc":"Контейнерлер, итераторлар және алгоритмдер бір бетте",
+    "tag-video":"ВИДЕО","mat2-title":"Алгоритмдік есептерді талдау","mat2-desc":"Шешімдерді қадам бойынша талдайтын 8 сабақ",
+    "tag-code":"КОД","mat3-title":"Код мысалдары","mat3-desc":"Деректер құрылымы мен алгоритмдердің дайын іске асырылуы",
+    "tests-eyebrow":"Тесттер","tests-title":"Әр модуль бойынша өзіңді тексер",
+    "th-test":"Тест","th-questions":"Сұрақ саны","th-status":"Мәртебе",
+    "test1-name":"Синтаксис негіздері","test2-name":"Деректер құрылымы",
+    "status-progress":"5/8 тапсырылды","status-new":"Басталмады",
+    "footer-note":"FARABIUS есімі Аристотельден кейінгі «екінші ұстаз» атанған ғұлама әл-Фарабидің құрметіне қойылған."
+  },
+  en: {
+    "nav-home":"Home","nav-math":"Higher Mathematics","nav-english":"English Language","nav-cpp":"Specialized C++","nav-tests":"Tests",
+    "eyebrow":"Materials","title":"Specialized C++",
+    "subtitle":"Syntax, data structures, algorithms, and OOP — what gets asked in the specialty exam and admission interview.",
+    "stat-modules":"modules","stat-lessons":"lessons","stat-tests":"tests",
+    "progress-overall":"Overall progress — 20%","cta-test":"Take a test →",
+    "program-eyebrow":"Program","program-title":"Five course modules",
+    "m1-title":"1. Syntax fundamentals","m1-meta":"6 lessons · completed",
+    "m1-l1":"Variables and data types","m1-l2":"Conditionals and loops","m1-l3":"Functions","m1-l4":"Pointers and references",
+    "m2-title":"2. Data structures","m2-meta":"7 lessons · not started",
+    "m2-l1":"Arrays and vectors","m2-l2":"Lists and queues","m2-l3":"Hash tables",
+    "m3-title":"3. Algorithms","m3-meta":"8 lessons · not started",
+    "m3-l1":"Sorting","m3-l2":"Searching","m3-l3":"Recursion and dynamic programming",
+    "m4-title":"4. OOP in C++","m4-meta":"6 lessons · not started",
+    "m4-l1":"Classes and objects","m4-l2":"Inheritance","m4-l3":"Polymorphism",
+    "m5-title":"5. Interview preparation","m5-meta":"5 lessons · not started",
+    "m5-l1":"Common problem walkthroughs","m5-l2":"Live coding practice","m5-l3":"Theory questions",
+    "materials-eyebrow":"Materials","materials-title":"Cheat sheets and code samples",
+    "mat1-title":"STL cheat sheet","mat1-desc":"Containers, iterators, and algorithms on one page",
+    "tag-video":"VIDEO","mat2-title":"Algorithm problem walkthroughs","mat2-desc":"8 sessions with step-by-step solutions",
+    "tag-code":"CODE","mat3-title":"Code samples","mat3-desc":"Ready-made implementations of data structures and algorithms",
+    "tests-eyebrow":"Tests","tests-title":"Check yourself in every module",
+    "th-test":"Test","th-questions":"Questions","th-status":"Status",
+    "test1-name":"Syntax fundamentals","test2-name":"Data structures",
+    "status-progress":"Passed 5/8","status-new":"Not started",
+    "footer-note":"FARABIUS is named after Al-Farabi, the scholar known as the \"Second Teacher\" after Aristotle."
+  }
+};
+initLangSwitch(translations);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Высшая математика | FARABIUS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-row">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4"/><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4" transform="rotate(45 12 12)"/></svg>
+      FARABIUS
+    </a>
+    <nav>
+      <a href="index.html" data-i18n="nav-home">Главная</a>
+      <a href="math.html" class="active" data-i18n="nav-math">Высшая математика</a>
+      <a href="english.html" data-i18n="nav-english">Английский язык</a>
+      <a href="cpp.html" data-i18n="nav-cpp">Профильный C++</a>
+      <a href="index.html#assessment" data-i18n="nav-tests">Тесты</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Язык">
+        <button data-lang="ru" class="active">RU</button>
+        <button data-lang="kk">KK</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="menu-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="subject-hero wrap">
+  <div class="icon-big">∫</div>
+  <div class="subject-hero-copy">
+    <div class="eyebrow"><span data-i18n="eyebrow">Материалы</span></div>
+    <h1 data-i18n="title">Высшая математика</h1>
+    <p class="lead" data-i18n="subtitle">Полный курс по темам вступительного экзамена: от пределов до дифференциальных уравнений — с разбором задач и практикой на каждую тему.</p>
+    <div class="subject-stats">
+      <div><strong>6</strong><span data-i18n="stat-modules">модулей</span></div>
+      <div><strong>37</strong><span data-i18n="stat-lessons">уроков</span></div>
+      <div><strong>3</strong><span data-i18n="stat-tests">теста</span></div>
+    </div>
+  </div>
+  <div class="overall-progress">
+    <div class="progress-label" data-i18n="progress-overall">Общий прогресс — 40%</div>
+    <div class="progress-track" style="margin-top:8px;"><div class="progress-fill" style="width:40%"></div></div>
+    <a href="#tests" class="btn btn-primary" style="margin-top:18px; width:100%; justify-content:center;" data-i18n="cta-test">Пройти тест →</a>
+  </div>
+</section>
+
+<section class="block" id="program">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="program-eyebrow">Программа</span></div>
+      <h2 data-i18n="program-title">Шесть модулей курса</h2>
+    </div>
+
+    <details class="module" open>
+      <summary>
+        <span data-i18n="m1-title">1. Пределы и непрерывность</span>
+        <span class="module-meta"><span data-i18n="m1-meta">5 уроков · изучено</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l1">Определение предела последовательности</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l2">Предел функции в точке</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l3">Замечательные пределы</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l4">Непрерывность и точки разрыва</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m1-l5">Практика: разбор 20 задач</span></li>
+      </ul>
+    </details>
+
+    <details class="module" open>
+      <summary>
+        <span data-i18n="m2-title">2. Дифференциальное исчисление</span>
+        <span class="module-meta"><span data-i18n="m2-meta">8 уроков · изучено</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot done"></span><span data-i18n="m2-l1">Производная: определение и смысл</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m2-l2">Правила дифференцирования</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m2-l3">Производные сложных функций</span></li>
+        <li><span class="lesson-dot done"></span><span data-i18n="m2-l4">Исследование функций и экстремумы</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m3-title">3. Интегральное исчисление</span>
+        <span class="module-meta"><span data-i18n="m3-meta">7 уроков · в процессе</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot done"></span><span data-i18n="m3-l1">Первообразная и неопределённый интеграл</span></li>
+        <li><span class="lesson-dot progress"></span><span data-i18n="m3-l2">Методы интегрирования</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m3-l3">Определённый интеграл и его приложения</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m4-title">4. Ряды</span>
+        <span class="module-meta"><span data-i18n="m4-meta">5 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l1">Числовые ряды и сходимость</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l2">Признаки сходимости</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m4-l3">Степенные ряды</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m5-title">5. Дифференциальные уравнения</span>
+        <span class="module-meta"><span data-i18n="m5-meta">6 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l1">Уравнения с разделяющимися переменными</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l2">Линейные уравнения первого порядка</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m5-l3">Уравнения второго порядка</span></li>
+      </ul>
+    </details>
+
+    <details class="module">
+      <summary>
+        <span data-i18n="m6-title">6. Линейная алгебра</span>
+        <span class="module-meta"><span data-i18n="m6-meta">6 уроков · не начато</span><svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#3C4C6B" stroke-width="2" stroke-linecap="round"/></svg></span>
+      </summary>
+      <ul class="lesson-list">
+        <li><span class="lesson-dot new"></span><span data-i18n="m6-l1">Матрицы и определители</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m6-l2">Системы линейных уравнений</span></li>
+        <li><span class="lesson-dot new"></span><span data-i18n="m6-l3">Векторные пространства</span></li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section class="block" id="materials-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="materials-eyebrow">Материалы</span></div>
+      <h2 data-i18n="materials-title">Конспекты и подборки задач</h2>
+    </div>
+    <div class="materials-list">
+      <div class="material-item">
+        <div class="material-icon">PDF</div>
+        <div><h4 data-i18n="mat1-title">Конспект по пределам и производным</h4><p data-i18n="mat1-desc">32 страницы, с формулами и примерами</p></div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon" data-i18n="tag-video">ВИДЕО</div>
+        <div><h4 data-i18n="mat2-title">Разбор интегралов на видео</h4><p data-i18n="mat2-desc">6 занятий по 20–30 минут</p></div>
+      </div>
+      <div class="material-item">
+        <div class="material-icon">PDF</div>
+        <div><h4 data-i18n="mat3-title">Сборник задач для практики</h4><p data-i18n="mat3-desc">120 задач с ответами по всем темам</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tests">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="tests-eyebrow">Тесты</span></div>
+      <h2 data-i18n="tests-title">Проверь себя по каждому модулю</h2>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th data-i18n="th-test">Тест</th>
+          <th data-i18n="th-questions">Вопросов</th>
+          <th data-i18n="th-status">Статус</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-i18n="test1-name">Пределы и непрерывность</td>
+          <td>10</td>
+          <td><span class="status done"><span class="dot done"></span><span data-i18n="status-done">Пройден 8/10</span></span></td>
+        </tr>
+        <tr>
+          <td data-i18n="test2-name">Дифференциальное исчисление</td>
+          <td>10</td>
+          <td><span class="status done"><span class="dot done"></span><span data-i18n="status-done2">Пройден 6/10</span></span></td>
+        </tr>
+        <tr>
+          <td data-i18n="test3-name">Интегральное исчисление</td>
+          <td>10</td>
+          <td><span class="status new"><span class="dot new"></span><span data-i18n="status-new">Не начат</span></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <div class="logo">FARABIUS</div>
+    <p data-i18n="footer-note">FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const translations = {
+  ru: {
+    "nav-home":"Главная","nav-math":"Высшая математика","nav-english":"Английский язык","nav-cpp":"Профильный C++","nav-tests":"Тесты",
+    "eyebrow":"Материалы","title":"Высшая математика",
+    "subtitle":"Полный курс по темам вступительного экзамена: от пределов до дифференциальных уравнений — с разбором задач и практикой на каждую тему.",
+    "stat-modules":"модулей","stat-lessons":"уроков","stat-tests":"теста",
+    "progress-overall":"Общий прогресс — 40%","cta-test":"Пройти тест →",
+    "program-eyebrow":"Программа","program-title":"Шесть модулей курса",
+    "m1-title":"1. Пределы и непрерывность","m1-meta":"5 уроков · изучено",
+    "m1-l1":"Определение предела последовательности","m1-l2":"Предел функции в точке","m1-l3":"Замечательные пределы","m1-l4":"Непрерывность и точки разрыва","m1-l5":"Практика: разбор 20 задач",
+    "m2-title":"2. Дифференциальное исчисление","m2-meta":"8 уроков · изучено",
+    "m2-l1":"Производная: определение и смысл","m2-l2":"Правила дифференцирования","m2-l3":"Производные сложных функций","m2-l4":"Исследование функций и экстремумы",
+    "m3-title":"3. Интегральное исчисление","m3-meta":"7 уроков · в процессе",
+    "m3-l1":"Первообразная и неопределённый интеграл","m3-l2":"Методы интегрирования","m3-l3":"Определённый интеграл и его приложения",
+    "m4-title":"4. Ряды","m4-meta":"5 уроков · не начато",
+    "m4-l1":"Числовые ряды и сходимость","m4-l2":"Признаки сходимости","m4-l3":"Степенные ряды",
+    "m5-title":"5. Дифференциальные уравнения","m5-meta":"6 уроков · не начато",
+    "m5-l1":"Уравнения с разделяющимися переменными","m5-l2":"Линейные уравнения первого порядка","m5-l3":"Уравнения второго порядка",
+    "m6-title":"6. Линейная алгебра","m6-meta":"6 уроков · не начато",
+    "m6-l1":"Матрицы и определители","m6-l2":"Системы линейных уравнений","m6-l3":"Векторные пространства",
+    "materials-eyebrow":"Материалы","materials-title":"Конспекты и подборки задач",
+    "mat1-title":"Конспект по пределам и производным","mat1-desc":"32 страницы, с формулами и примерами",
+    "tag-video":"ВИДЕО","mat2-title":"Разбор интегралов на видео","mat2-desc":"6 занятий по 20–30 минут",
+    "mat3-title":"Сборник задач для практики","mat3-desc":"120 задач с ответами по всем темам",
+    "tests-eyebrow":"Тесты","tests-title":"Проверь себя по каждому модулю",
+    "th-test":"Тест","th-questions":"Вопросов","th-status":"Статус",
+    "test1-name":"Пределы и непрерывность","test2-name":"Дифференциальное исчисление","test3-name":"Интегральное исчисление",
+    "status-done":"Пройден 8/10","status-done2":"Пройден 6/10","status-new":"Не начат",
+    "footer-note":"FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля."
+  },
+  kk: {
+    "nav-home":"Басты бет","nav-math":"Жоғары математика","nav-english":"Ағылшын тілі","nav-cpp":"Бейінді C++","nav-tests":"Тесттер",
+    "eyebrow":"Материалдар","title":"Жоғары математика",
+    "subtitle":"Кіру емтиханының тақырыптары бойынша толық курс: шектерден дифференциалдық теңдеулерге дейін — әр тақырып бойынша есептер талдауымен.",
+    "stat-modules":"модуль","stat-lessons":"сабақ","stat-tests":"тест",
+    "progress-overall":"Жалпы прогресс — 40%","cta-test":"Тестті тапсыру →",
+    "program-eyebrow":"Бағдарлама","program-title":"Курстың алты модулі",
+    "m1-title":"1. Шектер және үздіксіздік","m1-meta":"5 сабақ · оқылды",
+    "m1-l1":"Тізбек шегінің анықтамасы","m1-l2":"Функцияның нүктедегі шегі","m1-l3":"Тамаша шектер","m1-l4":"Үздіксіздік және үзіліс нүктелері","m1-l5":"Практика: 20 есепті талдау",
+    "m2-title":"2. Дифференциалдық есептеу","m2-meta":"8 сабақ · оқылды",
+    "m2-l1":"Туынды: анықтамасы және мағынасы","m2-l2":"Дифференциалдау ережелері","m2-l3":"Күрделі функциялардың туындылары","m2-l4":"Функцияны зерттеу және экстремумдар",
+    "m3-title":"3. Интегралдық есептеу","m3-meta":"7 сабақ · орындалуда",
+    "m3-l1":"Алғашқы функция және анықталмаған интеграл","m3-l2":"Интегралдау әдістері","m3-l3":"Анықталған интеграл және қолданылуы",
+    "m4-title":"4. Қатарлар","m4-meta":"5 сабақ · басталмады",
+    "m4-l1":"Сандық қатарлар және жинақтылық","m4-l2":"Жинақтылық белгілері","m4-l3":"Дәрежелік қатарлар",
+    "m5-title":"5. Дифференциалдық теңдеулер","m5-meta":"6 сабақ · басталмады",
+    "m5-l1":"Айнымалылары бөлінетін теңдеулер","m5-l2":"Бірінші ретті сызықтық теңдеулер","m5-l3":"Екінші ретті теңдеулер",
+    "m6-title":"6. Сызықтық алгебра","m6-meta":"6 сабақ · басталмады",
+    "m6-l1":"Матрицалар мен анықтауыштар","m6-l2":"Сызықтық теңдеулер жүйесі","m6-l3":"Векторлық кеңістіктер",
+    "materials-eyebrow":"Материалдар","materials-title":"Конспектілер мен есептер жинағы",
+    "mat1-title":"Шектер мен туындылар бойынша конспект","mat1-desc":"32 бет, формулалар мен мысалдармен",
+    "tag-video":"ВИДЕО","mat2-title":"Интегралдарды талдау бейнесабақтары","mat2-desc":"20–30 минуттан 6 сабақ",
+    "mat3-title":"Практикаға арналған есептер жинағы","mat3-desc":"Барлық тақырып бойынша жауаптары бар 120 есеп",
+    "tests-eyebrow":"Тесттер","tests-title":"Әр модуль бойынша өзіңді тексер",
+    "th-test":"Тест","th-questions":"Сұрақ саны","th-status":"Мәртебе",
+    "test1-name":"Шектер және үздіксіздік","test2-name":"Дифференциалдық есептеу","test3-name":"Интегралдық есептеу",
+    "status-done":"8/10 тапсырылды","status-done2":"6/10 тапсырылды","status-new":"Басталмады",
+    "footer-note":"FARABIUS есімі Аристотельден кейінгі «екінші ұстаз» атанған ғұлама әл-Фарабидің құрметіне қойылған."
+  },
+  en: {
+    "nav-home":"Home","nav-math":"Higher Mathematics","nav-english":"English Language","nav-cpp":"Specialized C++","nav-tests":"Tests",
+    "eyebrow":"Materials","title":"Higher Mathematics",
+    "subtitle":"A full course covering the entrance exam topics: from limits to differential equations — with worked problems and practice for every topic.",
+    "stat-modules":"modules","stat-lessons":"lessons","stat-tests":"tests",
+    "progress-overall":"Overall progress — 40%","cta-test":"Take a test →",
+    "program-eyebrow":"Program","program-title":"Six course modules",
+    "m1-title":"1. Limits and continuity","m1-meta":"5 lessons · completed",
+    "m1-l1":"Definition of a sequence limit","m1-l2":"Limit of a function at a point","m1-l3":"Notable limits","m1-l4":"Continuity and discontinuity points","m1-l5":"Practice: 20 worked problems",
+    "m2-title":"2. Differential calculus","m2-meta":"8 lessons · completed",
+    "m2-l1":"Derivative: definition and meaning","m2-l2":"Differentiation rules","m2-l3":"Derivatives of composite functions","m2-l4":"Function analysis and extrema",
+    "m3-title":"3. Integral calculus","m3-meta":"7 lessons · in progress",
+    "m3-l1":"Antiderivative and the indefinite integral","m3-l2":"Integration methods","m3-l3":"Definite integral and its applications",
+    "m4-title":"4. Series","m4-meta":"5 lessons · not started",
+    "m4-l1":"Numeric series and convergence","m4-l2":"Convergence tests","m4-l3":"Power series",
+    "m5-title":"5. Differential equations","m5-meta":"6 lessons · not started",
+    "m5-l1":"Separable equations","m5-l2":"First-order linear equations","m5-l3":"Second-order equations",
+    "m6-title":"6. Linear algebra","m6-meta":"6 lessons · not started",
+    "m6-l1":"Matrices and determinants","m6-l2":"Systems of linear equations","m6-l3":"Vector spaces",
+    "materials-eyebrow":"Materials","materials-title":"Notes and problem sets",
+    "mat1-title":"Notes on limits and derivatives","mat1-desc":"32 pages, with formulas and examples",
+    "tag-video":"VIDEO","mat2-title":"Video walkthroughs of integrals","mat2-desc":"6 sessions of 20–30 minutes",
+    "mat3-title":"Practice problem set","mat3-desc":"120 problems with answers across all topics",
+    "tests-eyebrow":"Tests","tests-title":"Check yourself in every module",
+    "th-test":"Test","th-questions":"Questions","th-status":"Status",
+    "test1-name":"Limits and continuity","test2-name":"Differential calculus","test3-name":"Integral calculus",
+    "status-done":"Passed 8/10","status-done2":"Passed 6/10","status-new":"Not started",
+    "footer-note":"FARABIUS is named after Al-Farabi, the scholar known as the \"Second Teacher\" after Aristotle."
+  }
+};
+initLangSwitch(translations);
+</script>
+
+</body>
+</html>

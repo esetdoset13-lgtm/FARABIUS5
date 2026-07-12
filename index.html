@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FARABIUS | Система подготовки</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-row">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4"/><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.4" transform="rotate(45 12 12)"/></svg>
+      FARABIUS
+    </a>
+    <nav>
+      <a href="index.html" class="active" data-i18n="nav-home">Главная</a>
+      <a href="math.html" data-i18n="nav-math">Высшая математика</a>
+      <a href="english.html" data-i18n="nav-english">Английский язык</a>
+      <a href="cpp.html" data-i18n="nav-cpp">Профильный C++</a>
+      <a href="#assessment" data-i18n="nav-tests">Тесты</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Язык">
+        <button data-lang="ru" class="active">RU</button>
+        <button data-lang="kk">KK</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="menu-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-row">
+    <div class="hero-copy">
+      <div class="eyebrow">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" stroke="#B8892B" stroke-width="1.6" transform="rotate(45 12 12)"/></svg>
+        <span data-i18n="hero-eyebrow">Подготовка к магистратуре</span>
+      </div>
+      <h1 data-i18n="hero-title">Готовься осмысленно, а не наугад</h1>
+      <p class="lead" data-i18n="hero-subtitle">FARABIUS собирает материалы по высшей математике, английскому и профильному C++ в одном месте — с тестами, которые показывают, где ты уже готов, а где ещё нужно поработать.</p>
+      <div class="cta-row">
+        <a href="math.html" class="btn btn-primary" data-i18n="hero-cta-primary">Начать подготовку</a>
+        <a href="#assessment" class="btn btn-ghost" data-i18n="hero-cta-secondary">Пройти тест →</a>
+      </div>
+      <div class="stat-line" data-i18n="hero-stat">3 направления · RU / KK / EN</div>
+    </div>
+    <div class="hero-graphic">
+      <div class="star-wrap">
+        <svg viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="94" stroke="#12213D" stroke-opacity="0.12"/>
+          <g class="star-spin">
+            <rect x="40" y="40" width="120" height="120" stroke="#B8892B" stroke-width="1.4"/>
+            <rect x="40" y="40" width="120" height="120" stroke="#B8892B" stroke-width="1.4" transform="rotate(45 100 100)"/>
+          </g>
+          <circle cx="100" cy="100" r="4" fill="#12213D"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="materials">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="materials-eyebrow">Материалы</span></div>
+      <h2 data-i18n="materials-title">Три направления, которые проверяют на вступительных</h2>
+    </div>
+    <div class="cards">
+      <a href="math.html" class="card">
+        <div class="card-icon">∫</div>
+        <h3 data-i18n="card1-title">Высшая математика</h3>
+        <p data-i18n="card1-desc">Пределы, ряды, дифференциальные уравнения — темы, которые чаще всего встречаются на экзамене.</p>
+        <div class="progress-track"><div class="progress-fill" style="width:40%"></div></div>
+        <div class="progress-label" data-i18n="card1-progress">Пройдено 40%</div>
+        <span class="card-link" data-i18n="card-cta">Открыть материалы →</span>
+      </a>
+      <a href="english.html" class="card">
+        <div class="card-icon">Aa</div>
+        <h3 data-i18n="card2-title">Английский язык</h3>
+        <p data-i18n="card2-desc">Академическое чтение, письмо и лексика для вступительного теста уровня B2+.</p>
+        <div class="progress-track"><div class="progress-fill" style="width:65%"></div></div>
+        <div class="progress-label" data-i18n="card2-progress">Пройдено 65%</div>
+        <span class="card-link" data-i18n="card-cta">Открыть материалы →</span>
+      </a>
+      <a href="cpp.html" class="card">
+        <div class="card-icon">&lt;/&gt;</div>
+        <h3 data-i18n="card3-title">Профильный C++</h3>
+        <p data-i18n="card3-desc">Алгоритмы, структуры данных и синтаксис — то, что спрашивают на собеседовании по специальности.</p>
+        <div class="progress-track"><div class="progress-fill" style="width:20%"></div></div>
+        <div class="progress-label" data-i18n="card3-progress">Пройдено 20%</div>
+        <span class="card-link" data-i18n="card-cta">Открыть материалы →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="assessment">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span data-i18n="assessment-eyebrow">Аттестация</span></div>
+      <h2 data-i18n="assessment-title">Проверь себя по каждому предмету</h2>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th data-i18n="th-subject">Предмет</th>
+          <th data-i18n="th-tests">Тестов пройдено</th>
+          <th data-i18n="th-status">Статус</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="math.html" data-i18n="row1-subject">Высшая математика</a></td>
+          <td>4 / 10</td>
+          <td><span class="status progress"><span class="dot progress"></span><span data-i18n="status-progress">В процессе</span></span></td>
+        </tr>
+        <tr>
+          <td><a href="english.html" data-i18n="row2-subject">Английский язык</a></td>
+          <td>7 / 10</td>
+          <td><span class="status progress"><span class="dot progress"></span><span data-i18n="status-progress2">В процессе</span></span></td>
+        </tr>
+        <tr>
+          <td><a href="cpp.html" data-i18n="row3-subject">Профильный C++</a></td>
+          <td>0 / 8</td>
+          <td><span class="status new"><span class="dot new"></span><span data-i18n="status-new">Не начат</span></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <div class="logo">FARABIUS</div>
+    <p data-i18n="footer-note">FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const translations = {
+  ru: {
+    "nav-home":"Главная","nav-math":"Высшая математика","nav-english":"Английский язык","nav-cpp":"Профильный C++","nav-tests":"Тесты",
+    "hero-eyebrow":"Подготовка к магистратуре",
+    "hero-title":"Готовься осмысленно, а не наугад",
+    "hero-subtitle":"FARABIUS собирает материалы по высшей математике, английскому и профильному C++ в одном месте — с тестами, которые показывают, где ты уже готов, а где ещё нужно поработать.",
+    "hero-cta-primary":"Начать подготовку","hero-cta-secondary":"Пройти тест →",
+    "hero-stat":"3 направления · RU / KK / EN",
+    "materials-eyebrow":"Материалы","materials-title":"Три направления, которые проверяют на вступительных",
+    "card1-title":"Высшая математика","card1-desc":"Пределы, ряды, дифференциальные уравнения — темы, которые чаще всего встречаются на экзамене.","card1-progress":"Пройдено 40%",
+    "card2-title":"Английский язык","card2-desc":"Академическое чтение, письмо и лексика для вступительного теста уровня B2+.","card2-progress":"Пройдено 65%",
+    "card3-title":"Профильный C++","card3-desc":"Алгоритмы, структуры данных и синтаксис — то, что спрашивают на собеседовании по специальности.","card3-progress":"Пройдено 20%",
+    "card-cta":"Открыть материалы →",
+    "assessment-eyebrow":"Аттестация","assessment-title":"Проверь себя по каждому предмету",
+    "th-subject":"Предмет","th-tests":"Тестов пройдено","th-status":"Статус",
+    "row1-subject":"Высшая математика","row2-subject":"Английский язык","row3-subject":"Профильный C++",
+    "status-progress":"В процессе","status-progress2":"В процессе","status-new":"Не начат",
+    "footer-note":"FARABIUS назван в честь аль-Фараби — учёного, которого называли «вторым учителем» после Аристотеля."
+  },
+  kk: {
+    "nav-home":"Басты бет","nav-math":"Жоғары математика","nav-english":"Ағылшын тілі","nav-cpp":"Бейінді C++","nav-tests":"Тесттер",
+    "hero-eyebrow":"Магистратураға дайындық",
+    "hero-title":"Кездейсоқ емес, саналы түрде дайындал",
+    "hero-subtitle":"FARABIUS жоғары математика, ағылшын тілі және бейінді C++ бойынша материалдарды бір жерге жинайды — қай жерде дайын екеніңді және қайда әлі жұмыс істеу керектігін көрсететін тесттермен.",
+    "hero-cta-primary":"Дайындықты бастау","hero-cta-secondary":"Тестті тапсыру →",
+    "hero-stat":"3 бағыт · RU / KK / EN",
+    "materials-eyebrow":"Материалдар","materials-title":"Кіру емтиханында тексерілетін үш бағыт",
+    "card1-title":"Жоғары математика","card1-desc":"Шектер, қатарлар, дифференциалдық теңдеулер — емтиханда жиі кездесетін тақырыптар.","card1-progress":"40% орындалды",
+    "card2-title":"Ағылшын тілі","card2-desc":"Академиялық оқу, жазу және B2+ деңгейіндегі кіру тестіне арналған лексика.","card2-progress":"65% орындалды",
+    "card3-title":"Бейінді C++","card3-desc":"Алгоритмдер, деректер құрылымы және синтаксис — мамандық бойынша сұхбатта сұралатын нәрселер.","card3-progress":"20% орындалды",
+    "card-cta":"Материалдарды ашу →",
+    "assessment-eyebrow":"Аттестаттау","assessment-title":"Әр пән бойынша өзіңді тексер",
+    "th-subject":"Пән","th-tests":"Тапсырылған тесттер","th-status":"Мәртебе",
+    "row1-subject":"Жоғары математика","row2-subject":"Ағылшын тілі","row3-subject":"Бейінді C++",
+    "status-progress":"Орындалуда","status-progress2":"Орындалуда","status-new":"Басталмады",
+    "footer-note":"FARABIUS есімі Аристотельден кейінгі «екінші ұстаз» атанған ғұлама әл-Фарабидің құрметіне қойылған."
+  },
+  en: {
+    "nav-home":"Home","nav-math":"Higher Mathematics","nav-english":"English Language","nav-cpp":"Specialized C++","nav-tests":"Tests",
+    "hero-eyebrow":"Master's admission prep",
+    "hero-title":"Prepare with a plan, not a guess",
+    "hero-subtitle":"FARABIUS brings together materials for higher mathematics, English, and specialized C++ in one place — with tests that show where you're ready and where you still need work.",
+    "hero-cta-primary":"Start preparing","hero-cta-secondary":"Take a test →",
+    "hero-stat":"3 tracks · RU / KK / EN",
+    "materials-eyebrow":"Materials","materials-title":"Three tracks tested at admission",
+    "card1-title":"Higher Mathematics","card1-desc":"Limits, series, differential equations — the topics that come up most often on the exam.","card1-progress":"40% complete",
+    "card2-title":"English Language","card2-desc":"Academic reading, writing, and vocabulary for the B2+ entrance test.","card2-progress":"65% complete",
+    "card3-title":"Specialized C++","card3-desc":"Algorithms, data structures, and syntax — what gets asked in the specialty interview.","card3-progress":"20% complete",
+    "card-cta":"Open materials →",
+    "assessment-eyebrow":"Assessment","assessment-title":"Check yourself in every subject",
+    "th-subject":"Subject","th-tests":"Tests completed","th-status":"Status",
+    "row1-subject":"Higher Mathematics","row2-subject":"English Language","row3-subject":"Specialized C++",
+    "status-progress":"In progress","status-progress2":"In progress","status-new":"Not started",
+    "footer-note":"FARABIUS is named after Al-Farabi, the scholar known as the \"Second Teacher\" after Aristotle."
+  }
+};
+initLangSwitch(translations);
+</script>
+
+</body>
+</html>
